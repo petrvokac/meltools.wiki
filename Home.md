@@ -22,6 +22,10 @@ Calculation method: matrix exponential calculation using Padé approximation fro
 
 Current version: melendf-170915.tar.gz. Distribution file contains Python3 sources. ENDF decay data are not included.
 
+## Python&PyX tools
 
+Set of tools written in Python3 using PyX library. Batch plot to single page figures in PDF format. PdfTk is used to merge figures into single PDF file.  
+
+Current version: meltoolspython-170905.tar.gz. Distribution file contains Python3 sources.
 
 
