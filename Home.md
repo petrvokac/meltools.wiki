@@ -12,6 +12,7 @@ Current version: readptf-170818.tar.gz. Distribution file contains Fortran sourc
 
 Simple GUI for Readptf and Gnuplot, written in Python.
 
-Current version: Distribution file contains Python sources.
+Current version: browseptf-170922.tar.gz. Distribution file contains Python sources.
+
 
 
