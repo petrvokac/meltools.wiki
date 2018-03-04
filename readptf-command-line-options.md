@@ -6,17 +6,17 @@ Command line arguments:
 
 3. (integer) option:
 
-0 - time not in output,
+                     0 - time not in output,
 
-1 - time in the first column (default),
+                     1 - time in the first column (default),
 
-2 - time max min imax imin
+                     2 - time max min imax imin
 
-3 - like 2 but min>0.0
+                     3 - like 2 but min>0.0
 
-4 - time sum
+                     4 - time sum
 
-5 - variable index in the MELPTF data array
+                     5 - variable index in the MELPTF data array
 
 only for varindex:
 
