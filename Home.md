@@ -12,7 +12,16 @@ Current version: readptf-170818.tar.gz. Distribution file contains Fortran sourc
 
 Simple GUI for Readptf and Gnuplot, written in Python.
 
-Current version: browseptf-170922.tar.gz. Distribution file contains Python sources.
+Current version: browseptf-170922.tar.gz. Distribution file contains Python3 sources.
+
+## Melendf
+
+Tool for preparation of decay heat (DCH) and radionuclide (RN) sections of MELCOR input data. Supports MELCOR 1.8.6 and MELCOR 2.2 formats. Inventory of irradiated fuel sample should be prepared separately (using e.g.: SCALE code).
+
+Calculation method: matrix exponential calculation using Padé approximation from SciPy. 
+
+Current version: melendf-170915.tar.gz. Distribution file contains Python3 sources. ENDF decay data are not included.
+
 
 
 
