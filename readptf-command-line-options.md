@@ -1,16 +1,21 @@
 Command line arguments:
 
-(string) plot file name
+1. (string) plot file name
 
-(string) variable name(s) - varindex - list - time - sp - index - check
+2. (string) variable name(s) - varindex - list - time - sp - index - check
 
-(integer) option
+3. (integer) option:
 
 0 - time not in output,
+
 1 - time in the first column (default),
+
 2 - time max min imax imin
+
 3 - like 2 but min>0.0
+
 4 - time sum
+
 5 - variable index in the MELPTF data array
 
 only for varindex:
