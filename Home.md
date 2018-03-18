@@ -4,7 +4,7 @@
 
 Readptf is a command line tool to extract data from MELCOR binary plot file. Output is ASCII data organised in columns. Command line [options](https://github.com/petrvokac/meltools/wiki/readptf-command-line-options).
 
-Tranptf is a command line tool for transformation of MELCOR binary plot files. It can merge several plot files together and filter out just selected data. Output is in the binary format.  
+Tranptf is a command line tool for transformation of MELCOR binary plot files. It can merge several plot files together and filter out just selected data. Output is in the binary format. [configuration-file](https://github.com/petrvokac/meltools/wiki/tranptf-config)
 
 Current version: readptf-170818.tar.gz. Distribution file contains Fortran sources and makefile. 
 
