@@ -10,7 +10,7 @@ Current version: readptf-170818.tar.gz. Distribution file contains Fortran sourc
 
 ## Browseptf
 
-Simple GUI for Readptf and Gnuplot, written in Python.
+Simple GUI for Readptf and [Gnuplot](www.gnuplot.info), written in Python.
 
 Current version: browseptf-170922.tar.gz. Distribution file contains Python3 sources.
 
@@ -24,7 +24,11 @@ Current version: melendf-170915.tar.gz. Distribution file contains Python3 sourc
 
 ## Python&PyX tools
 
-Set of tools written in Python3 using PyX library. Batch plot to single page figures in PDF format. PdfTk is used to merge figures into single PDF file.  
+Set of tools written in Python3 using PyX library. Batch plot to single page figures in PDF format. These can be easily included into pdfLaTeX/pdfTeX documents. PdfTk is used to merge figures into single PDF file. It can be used to perform simple animation in the pdf viewer.  
+
+List of [tools](https://github.com/petrvokac/meltools/wiki/meltools-python-pyx)
+
+Note: these scripts contain direct call of UNIX commands.
 
 Current version: meltoolspython-170905.tar.gz. Distribution file contains Python3 sources.
 
