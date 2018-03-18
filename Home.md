@@ -30,4 +30,6 @@ Current version: meltoolspython-170905.tar.gz. Distribution file contains Python
 
 ## Installation of packages
 
-No installation procedure is provided. Each Python package consists of main executable script(s) in the package root directory and Python modules in subfolders. It is enough to copy the content of the package somewhere to system PATH. All the necessary Python3 modules should be installed, e.g.: [SciPy](https://www.scipy.org), [PyX](http://pyx.sourceforge.net), [PyGObject](https://pygobject.readthedocs.io/en/latest/) ...  
+<p>
+No installation procedure is provided. Each Python package consists of main executable script(s) in the package root directory and Python modules in subfolders. It is enough to copy the content of the package somewhere to system PATH. All the necessary Python3 modules should be installed, e.g.: [SciPy](https://www.scipy.org), [PyX](http://pyx.sourceforge.net), [PyGObject](https://pygobject.readthedocs.io/en/latest/) ...  <br \>
+<\p>
