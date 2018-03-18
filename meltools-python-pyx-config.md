@@ -10,4 +10,9 @@ Supported keywords are:
 
 **iStep** plot every `iStep`th record (default = 1, i.e.: plot all records)
 
+**sTitle** Text to be shown in the chart title
+
+**spdfdir** folder to put single page pdfs
+
+**spdffn** file name of joined pdf (it is put into pdf subfolder)
 
