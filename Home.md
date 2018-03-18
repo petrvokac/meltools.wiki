@@ -26,7 +26,7 @@ Current version: melendf-170915.tar.gz. Distribution file contains Python3 sourc
 
 Set of tools written in Python3 using PyX library. Batch plot to single page figures in PDF format. These can be easily included into pdfLaTeX/pdfTeX documents. PdfTk is used to merge figures into single PDF file. It can be used to perform simple animation in the pdf viewer.  
 
-List of [tools](https://github.com/petrvokac/meltools/wiki/meltools-python-pyx)
+List of [tools](https://github.com/petrvokac/meltools/wiki/meltools-python-pyx), [configuration ](https://github.com/petrvokac/meltools/wiki/meltools-python-pyx-config) file format.
 
 Note: these scripts contain direct call of UNIX commands.
 
