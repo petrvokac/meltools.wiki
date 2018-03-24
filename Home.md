@@ -14,6 +14,10 @@ Simple GUI for Readptf and [Gnuplot](www.gnuplot.info), written in Python.
 
 Current version: browseptf-170922.tar.gz. Distribution file contains Python3 sources.
 
+Command line: `browseptf.py plotfile`
+
+where `plotfile` is the file name of the MELCOR binary plot file. Default is `MELPTF`.
+
 ## Melendf
 
 Tool for preparation of decay heat (DCH) and radionuclide (RN) sections of MELCOR input data. Supports MELCOR 1.8.6 and MELCOR 2.2 formats. Inventory of irradiated fuel sample should be prepared separately (using e.g.: SCALE code).
