@@ -32,7 +32,7 @@ For `cor-volf.py`:
 
 **lCompList** space separated list of components to plot in `cor-volf.py`. Default: fu cl cn ss ns pb pd mb1 mp1 mb2 mp2.
 
-**lCCompList** space separated list of colors to plot components in `cor-volf.py`. Colors are assigned to components in the same order as in `lCompList`, both lists should have the same number of items. Default: pyx.color.cmyk.Red pyx.color.cmyk.YellowGreen pyx.color.cmyk.RoyalBlue pyx.color.cmyk.OliveGreen pyx.color.cmyk.Violet pyx.color.cmyk.Yellow pyx.color.cmyk.Dandelion pyx.color.cmyk.Lavender pyx.color.cmyk.Orchid pyx.color.cmyk.Maroon pyx.color.cmyk.Brown. For complete list of colors available, see [PyX](http://pyx.sourceforge.net) manual.
+**lCCompList** space separated list of colors to plot components in `cor-volf.py`. Colors are assigned to components in the same order as in `lCompList`, both lists should have the same number of items. Default: Red YellowGreen RoyalBlue OliveGreen Violet Yellow Dandelion Lavender Orchid Maroon Brown. For complete list of colors available in `pyx.color.cmyk.*`, see [PyX](http://pyx.sourceforge.net) manual.
 
 **scvDown** space separated list of numbers of CVHs representing downcomer for `cor-volf.py`. No default. If not provided downcomer volumes are not included in the plot.
 
@@ -79,7 +79,6 @@ For `cor-tz.py`:
 **lVars**       list of variables for cor-tz plot
       
 **lRing**       list of ring numbers for cor-tz plot (same number as lVars)
-
 
 
 
