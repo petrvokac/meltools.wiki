@@ -74,7 +74,7 @@ For `cvh-tvap.py`:
 
 **x0tscale**    temperature scale left position in the horizontal direction
 
-**lHSlal** list of HS numbers 
+**lHSlal** list of HS elevations
 
 For `cor-tz.py`:
 
