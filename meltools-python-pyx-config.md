@@ -2,7 +2,7 @@ Configuration file is formatted in the following form:
 
 `keyword` _value_
 
-Supported keywords are:
+Supported keywords in all pyx scripts are:
 
 **sptf** file name of the melcor binary plot file (MELPTF default)
 
@@ -24,8 +24,23 @@ Supported keywords are:
 
 **noutfdig** number of digits in numbering of single page pdf files (used as filename, zeros are added from left). Default is 4.
 
-**lCompList** list of components to plot in `cor-volf.py`. Default: fu cl cn ss ns pb pd mb1 mp1 mb2 mp2.
+For `cor-volf.py`:
 
-**lCCompList** list of colors to plot components in `cor-volf.py`. Colors are assigned to components in order of `lCompList`, both lists should have the same number of items. Default: pyx.color.cmyk.Red pyx.color.cmyk.YellowGreen pyx.color.cmyk.RoyalBlue pyx.color.cmyk.OliveGreen pyx.color.cmyk.Violet pyx.color.cmyk.Yellow pyx.color.cmyk.Dandelion pyx.color.cmyk.Lavender pyx.color.cmyk.Orchid pyx.color.cmyk.Maroon pyx.color.cmyk.Brown. For complete list of colors available, see [PyX](http://pyx.sourceforge.net) manual.
+**lCompList** space separated list of components to plot in `cor-volf.py`. Default: fu cl cn ss ns pb pd mb1 mp1 mb2 mp2.
 
+**lCCompList** space separated list of colors to plot components in `cor-volf.py`. Colors are assigned to components in the same order as in `lCompList`, both lists should have the same number of items. Default: pyx.color.cmyk.Red pyx.color.cmyk.YellowGreen pyx.color.cmyk.RoyalBlue pyx.color.cmyk.OliveGreen pyx.color.cmyk.Violet pyx.color.cmyk.Yellow pyx.color.cmyk.Dandelion pyx.color.cmyk.Lavender pyx.color.cmyk.Orchid pyx.color.cmyk.Maroon pyx.color.cmyk.Brown. For complete list of colors available, see [PyX](http://pyx.sourceforge.net) manual.
+
+**scvDown** space separated list of numbers of CVHs representing downcomer for `cor-volf.py`. No default. If not provided downcomer volumes are not included in the plot.
+
+For `cor-tlh.py`:
+
+**xRVESS**      radius of the vessel
+**xRVLH**       radius of the lower head
+**nlh2**        number of temperature points - isolation
+**nlh1**        number of temperature points - steel
+**dzlh2**       spherical vessel wall thickness - isolation
+**dzlh1**       spherical vessel wall thickness - steel
+**dzrv2**       cylindrical vessel wall thickness - isolation
+**dzrv1**       cylindrical vessel wall thickness - steel 
+**ntlp**        lower plenum top node
 
