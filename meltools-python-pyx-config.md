@@ -1,23 +1,31 @@
 Configuration file is formatted in the following form:
 
-`keyword` `value`
+`keyword` _value_
 
 Supported keywords are:
 
 **sptf** file name of the melcor binary plot file (MELPTF default)
 
-**iStart** plot record number to start with (default = 0, i.e.: start with the first record)
+**iStart** plot record number to start with (default = 0, i.e.: start with the first record).
 
-**iStop** plot record to stop with (default = 0, i.e.: go to the end)
+**iStop** plot record to stop with (default = 0, i.e.: go to the end).
 
-**iStep** plot every `iStep`th record (default = 1, i.e.: plot all records)
+**iStep** plot every `iStep`th record (default = 1, i.e.: plot all records).
 
-**sTitle** Text to be shown in the chart title
+**sTitle** Text to be shown in the chart title.
 
-**spdfdir** folder to put single page pdfs
+**spdfdir** folder to put single page pdfs.
 
-**spdffn** file name of joined pdf (it is put into pdf subfolder)
+**spdffn** file name of joined pdf (it is put into pdf subfolder).
 
-**iClean** default value **0**: pdf files in the `spdfdir` from previous run are kept, **1** files in `spdfdir` are all deleted at the start of the script 
+**iClean** default value **0**: pdf files in the `spdfdir` from previous run are kept, **1** files in `spdfdir` are all deleted at the start of the script. 
 
-**bPrintOpt** check output of configuration options to the console, `True` print options `False` do not
+**bPrintOpt** check output of configuration options to the console; `True` print options, `False` do not.
+
+**noutfdig** number of digits in numbering of single page pdf files (used as filename, zeros are added from left). Default is 4.
+
+**lCompList** list of components to plot in `cor-volf.py`. Default: fu cl cn ss ns pb pd mb1 mp1 mb2 mp2.
+
+**lCCompList** list of colors to plot components in `cor-volf.py`. Colors are assigned to components in order of `lCompList`, both lists should have the same number of items. Default: pyx.color.cmyk.Red pyx.color.cmyk.YellowGreen pyx.color.cmyk.RoyalBlue pyx.color.cmyk.OliveGreen pyx.color.cmyk.Violet pyx.color.cmyk.Yellow pyx.color.cmyk.Dandelion pyx.color.cmyk.Lavender pyx.color.cmyk.Orchid pyx.color.cmyk.Maroon pyx.color.cmyk.Brown. For complete list of colors available, see [PyX](http://pyx.sourceforge.net) manual.
+
+
