@@ -24,7 +24,7 @@ Tool for preparation of decay heat (DCH) and radionuclide (RN) sections of MELCO
 
 Calculation method: matrix exponential calculation using Padé approximation from SciPy. 
 
-Current version: melendf-170915.tar.gz. Distribution file contains Python3 sources. ENDF decay data are not included.
+Current version: melendf-170915.tar.gz. Distribution file contains Python3 sources. ENDF decay data downloaded from [t2.lanl.gov](https://t2.lanl.gov/nis/data/endf/decayVII.1.html) are included. Current version uses ENDF files directly and pickle data are no longer needed.
 
 Command line: `melendf.py configfile`
 
