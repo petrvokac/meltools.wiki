@@ -24,6 +24,10 @@ Supported keywords in all pyx scripts are:
 
 **noutfdig** number of digits in numbering of single page pdf files (used as filename, zeros are added from left). Default is 4.
 
+**sunits**  PyX units, change `xscale` accordingly
+
+**xscale**  larger value -> smaller text
+
 For `cor-volf.py`:
 
 **lCompList** space separated list of components to plot in `cor-volf.py`. Default: fu cl cn ss ns pb pd mb1 mp1 mb2 mp2.
@@ -51,4 +55,22 @@ For `cor-tlh.py`:
 **dzrv1**       cylindrical vessel wall thickness - steel
  
 **ntlp**        lower plenum top node
+
+For `cvh-liqlev.py` or `cvh-tvap.py`:
+
+**x00**         horizontal offset for all the cvh volumes in `cvh-*` plots
+
+**xra**         size of arrow heads in arrows representing flow paths
+
+**ztics**       list of floats, ticks of _z_ axis for `cvh-*` plots
+
+**xtics**       list of floats, ticks of _x_ axis for `cvh-*` plots (no _x_ axis is plotted when omitted)
+
+For `cvh-tvap.py`:
+
+**dxtscale**    temperature scale thickness
+
+**x0tscale**    temperature scale left position in the horizontal direction
+
+
 
