@@ -28,7 +28,7 @@ Current version: melendf-170915.tar.gz. Distribution file contains Python3 sourc
 
 Command line: `melendf.py configfile`
 
-where `configfile` is a configuration file in following format. 
+where `configfile` is a configuration file in following [format](https://github.com/petrvokac/meltools/wiki/melendf-config). 
 
 ## Python&PyX tools
 
