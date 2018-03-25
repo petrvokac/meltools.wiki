@@ -35,12 +35,20 @@ For `cor-volf.py`:
 For `cor-tlh.py`:
 
 **xRVESS**      radius of the vessel
+
 **xRVLH**       radius of the lower head
+
 **nlh2**        number of temperature points - isolation
+
 **nlh1**        number of temperature points - steel
+
 **dzlh2**       spherical vessel wall thickness - isolation
+
 **dzlh1**       spherical vessel wall thickness - steel
+
 **dzrv2**       cylindrical vessel wall thickness - isolation
-**dzrv1**       cylindrical vessel wall thickness - steel 
+
+**dzrv1**       cylindrical vessel wall thickness - steel
+ 
 **ntlp**        lower plenum top node
 
