@@ -72,5 +72,14 @@ For `cvh-tvap.py`:
 
 **x0tscale**    temperature scale left position in the horizontal direction
 
+For `cor-tz.py`:
+
+**lSerTit**     list of titles for series in tz charts
+      
+**lVars**       list of variables for cor-tz plot
+      
+**lRing**       list of ring numbers for cor-tz plot (same number as lVars)
+
+
 
 
