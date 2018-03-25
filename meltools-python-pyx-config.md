@@ -66,6 +66,8 @@ For `cvh-liqlev.py` or `cvh-tvap.py`:
 
 **xtics**       list of floats, ticks of _x_ axis for `cvh-*` plots (no _x_ axis is plotted when omitted)
 
+**ttics**
+
 For `cvh-tvap.py`:
 
 **dxtscale**    temperature scale thickness
@@ -79,6 +81,5 @@ For `cor-tz.py`:
 **lVars**       list of variables for cor-tz plot
       
 **lRing**       list of ring numbers for cor-tz plot (same number as lVars)
-
 
 
