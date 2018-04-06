@@ -18,6 +18,16 @@ Command line: `browseptf.py plotfile`
 
 where `plotfile` is the file name of the MELCOR binary plot file. Default is `MELPTF`.
 
+**Note for use with X11**
+
+It can be recommended to switch off continuous screen redraw on window
+resize.  This avoids multiple rereading of data when gnuplot window is
+resized.
+
+E.g.: in xfce4: Settings Editor: xfwm4 box_resize=True
+
+
+
 ## Melendf
 
 Tool for preparation of decay heat (DCH) and radionuclide (RN) sections of MELCOR input data. Supports MELCOR 1.8.6 and MELCOR 2.2 formats. Inventory of irradiated fuel sample should be prepared separately (using e.g.: SCALE code).
