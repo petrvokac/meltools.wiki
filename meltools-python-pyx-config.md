@@ -57,23 +57,20 @@ For `cor-tlh.py`:
 **ntlp**        lower plenum top node
 
 Optionally, specific parameters for cor-tlh.py can be provided in pickle file, e.g.: 
-``
-  f=open("cor_to_lhead.pickle",'wb')
-  pickle.dump(lz,f)
-  pickle.dump(.lr,f)
-  pickle.dump(ntlp,f)
-  pickle.dump(dzrv1,f)
-  pickle.dump(dzrv2,f)
-  pickle.dump(dzlh1,f)
-  pickle.dump(dzlh2,f)
-  pickle.dump(nlh1,f)
-  pickle.dump(nlh2,f)
-  pickle.dump(rvlh,f)
-  pickle.dump(rvess,f)
-  f.close()
-``
 
-
+`  f=open("cor_to_lhead.pickle",'wb')`
+  `pickle.dump(lz,f)`
+  `pickle.dump(.lr,f)`
+  `pickle.dump(ntlp,f)`
+  `pickle.dump(dzrv1,f)`
+  `pickle.dump(dzrv2,f)`
+  `pickle.dump(dzlh1,f)`
+  `pickle.dump(dzlh2,f)`
+  `pickle.dump(nlh1,f)`
+  `pickle.dump(nlh2,f)`
+  `pickle.dump(rvlh,f)`
+  `pickle.dump(rvess,f)`
+  `f.close()`
 
 For `cvh-liqlev.py` or `cvh-tvap.py`:
 
