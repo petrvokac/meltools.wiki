@@ -58,19 +58,19 @@ For `cor-tlh.py`:
 
 Optionally, specific parameters for cor-tlh.py can be provided in pickle file, e.g.: 
 
-`  f=open("cor_to_lhead.pickle",'wb')`
-  `pickle.dump(lz,f)`
-  `pickle.dump(.lr,f)`
-  `pickle.dump(ntlp,f)`
-  `pickle.dump(dzrv1,f)`
-  `pickle.dump(dzrv2,f)`
-  `pickle.dump(dzlh1,f)`
-  `pickle.dump(dzlh2,f)`
-  `pickle.dump(nlh1,f)`
-  `pickle.dump(nlh2,f)`
-  `pickle.dump(rvlh,f)`
-  `pickle.dump(rvess,f)`
-  `f.close()`
+  `f=open("cor_to_lhead.pickle",'wb')`<br />
+  `pickle.dump(lz,f)`<br />
+  `pickle.dump(.lr,f)`<br />
+  `pickle.dump(ntlp,f)`<br />
+  `pickle.dump(dzrv1,f)`<br />
+  `pickle.dump(dzrv2,f)`<br />
+  `pickle.dump(dzlh1,f)`<br />
+  `pickle.dump(dzlh2,f)`<br />
+  `pickle.dump(nlh1,f)`<br />
+  `pickle.dump(nlh2,f)`<br />
+  `pickle.dump(rvlh,f)`<br />
+  `pickle.dump(rvess,f)`<br />
+  `f.close()`<br />
 
 For `cvh-liqlev.py` or `cvh-tvap.py`:
 
