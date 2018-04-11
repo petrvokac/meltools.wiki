@@ -6,7 +6,7 @@
 
 **Tranptf** is a command line tool for transformation of MELCOR binary plot files. It can merge several plot files together and filter out just selected data. Output is in the binary format (MELCOR plot file). **Tranptf** has one obligatory command line argument: name of a [configuration-file](https://github.com/petrvokac/meltools/wiki/tranptf-config).
 
-Current version: readptf-170818.tar.gz. Distribution file contains Fortran sources and makefile. 
+Current version: readptf-180411.tar.gz. Distribution file contains Fortran sources and makefile. 
 
 ## Browseptf
 
