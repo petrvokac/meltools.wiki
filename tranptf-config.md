@@ -58,9 +58,9 @@ It is in FORTRAN namelist format. Namelist name is "&INPUT" and the
   <li><b>svarlist</b> : filename (character*20) <br /> this file
       should contain list of variables to output <br /> format: one
       variable name per line <br /> Default value: empty string, i.e.:
-      no filtering.  <br /> <font color="red">Note</font>: the last
-      variable in the <i>svarlist</i> should be scalar. When it is a
-      vector variable, the transformation is stopped.
+      no filtering.  <br /> 
+
+<font color="red">Note</font>: Variable <code>COR-TSCV</code> is needed in function fSP1() to evaluate COR nodalization in python tools.
   </li>
 
   <li><font color="red"><b>sdtmin</b> skip records with time-timelast&lt;dtmin</font><br />
