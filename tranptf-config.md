@@ -60,7 +60,7 @@ It is in FORTRAN namelist format. Namelist name is "&INPUT" and the
       variable name per line <br /> Default value: empty string, i.e.:
       no filtering.  <br /> 
 
-<font color="red">Note</font>: Variable <code>COR-TSCV</code> is needed in function fSP1() to evaluate COR nodalization in python tools.
+<font color="red">Note</font>: Variable <code>COR-TSCV</code> is needed in function pvmisc.fSP1() to evaluate COR nodalization in python tools.
   </li>
 
   <li><font color="red"><b>sdtmin</b> skip records with time-timelast&lt;dtmin</font><br />
