@@ -2,7 +2,7 @@
 
 ## dogpl.sh
 
-Run `gnuplot` with all gnuplot scripts named `*.gpl` in the current directory.
+Run `gnuplot` with all [Gnuplot](www.gnuplot.info) scripts named `*.gpl` in the current directory.
 
 ## lmelcor1.sh
 
@@ -23,4 +23,3 @@ Tail of the last 3 lines of `nohup.out` in all directories found by `lmelcor.sh`
 ## lmelstp.sh
 
 Run `touch MELSTP` in all directories found by `lmelcor.sh`.
-
