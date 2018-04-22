@@ -26,8 +26,6 @@ resized.
 
 E.g.: in xfce4: Settings Editor: xfwm4 box_resize=True
 
-
-
 ## Melendf
 
 Tool for preparation of decay heat (DCH) and radionuclide (RN) sections of MELCOR input data. Supports MELCOR 1.8.6 and MELCOR 2.2 formats. Inventory of irradiated fuel sample should be prepared separately (using e.g.: SCALE code).
@@ -38,13 +36,13 @@ Current version: melendf-170915.tar.gz. Distribution file contains Python3 sourc
 
 Command line: `melendf.py configfile`
 
-where `configfile` is a configuration file in following [format](https://github.com/petrvokac/meltools/wiki/melendf-config). 
+where `configfile` is a configuration file in following [format](melendf-config). 
 
 ## Python&PyX tools
 
 Set of tools written in Python3 using PyX library. Batch plot to single page figures in PDF format. These can be easily included into pdfLaTeX/pdfTeX documents. PdfTk is used to merge figures into single PDF file. It can be used to perform simple animation in the pdf viewer.  
 
-List of [tools](https://github.com/petrvokac/meltools/wiki/meltools-python-pyx), [configuration ](https://github.com/petrvokac/meltools/wiki/meltools-python-pyx-config) file format.
+List of [tools](meltools-python-pyx), [configuration ](meltools-python-pyx-config) file format.
 
 Note: these scripts contain direct call of UNIX commands.
 
@@ -52,7 +50,7 @@ Current version: meltoolspython-170905.tar.gz. Distribution file contains Python
 
 ## Melbash
 
-Few BASH scripts for MELCOR. [Melbash](melbash) 
+Few BASH scripts for MELCOR. [Melbash](melbash). 
 
 ## Installation of packages
 
@@ -60,3 +58,4 @@ No installation procedure is provided. Each Python package consists of main exec
 [SciPy](https://www.scipy.org),
 [PyX](http://pyx.sourceforge.net),
 [PyGObject](https://pygobject.readthedocs.io/en/latest/), as well as used codes, e.g.: [gnuplot](www.gnuplot.info), [PDFtk](https://www.pdflabs.com/tools/pdftk-the-pdf-toolkit/). 
+
