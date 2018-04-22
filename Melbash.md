@@ -12,5 +12,15 @@ Assuming `melcor` is the MELCOR 1.8.6 executable name, this script finds all pro
 
 Dtto for MELCOR 2.x assuming executable name `melcor2`. 
 
+## lmelcor.sh
+
+Runs `lmelcor2.sh` and `lmelcor1.sh`.
+
 ## lmeltail.sh
+
+Tail of the last 3 lines of `nohup.out` in all directories found by `lmelcor.sh`.
+
+## lmelstp.sh
+
+Run `touch MELSTP` in all directories found by `lmelcor.sh`.
 
